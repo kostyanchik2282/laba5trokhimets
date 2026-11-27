@@ -1,0 +1,177 @@
+
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: #f4ecd8;
+    color: #2b180a;
+}
+
+table {
+    width: 100%;
+    height: 100%;
+    border-collapse: collapse;
+    
+}
+
+td {
+    text-align: center;
+    vertical-align: middle;
+    padding: 10px;
+    font-size: 16px;
+    border: 2px solid #664422;
+}
+
+a {
+    text-decoration: none;
+    color: #4a2810;
+    font-weight: bold;
+    display: block;
+}
+
+a:hover {
+    color: #b8860b;
+}
+
+h1 {
+    color: #4a2810;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+h2 {
+    color: #4a2810;
+    font-size: 24px;
+    margin-top: 30px;
+    margin-bottom: 10px;
+}
+
+.center-cell {
+    background: #e8d7b5;
+    font-size: 18px;
+}
+
+.blocked {
+    color: #8b7d6b;
+    font-style: italic;
+    font-size: 14px;
+}
+
+.container {
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 30px 20px;
+}
+
+.start-btn {
+    display: inline-block;
+    background-color: #4a2810;
+    color: #f4ecd8;
+    padding: 12px 24px;
+    border-radius: 6px;
+    margin: 10px 0 20px 0;
+}
+
+.start-btn:hover {
+    background-color: #b8860b;
+    color: #ffffff;
+}
+
+
+#map-schema {
+    height: auto;
+    margin-top: 15px;
+}
+
+.container p {
+    line-height: 1.6;
+    font-size: 16px;
+    margin-bottom: 16px;
+}
+
+#map-schema td {
+    border: 1px solid #664422;
+    background-color: #e8d7b5;
+    color: #4a2810;
+    padding: 12px 8px;
+    font-size: 14px;
+    width: 20%;
+}
+
+td img {
+    border-radius: 4px;
+}
+/* Контейнер внутри ячейки */
+.location_container {
+    margin: 1cm auto;
+    text-align: center;
+}
+
+/* Общие настройки плавности и стиля для всех картинок */
+.loc_side, .loc_side_tall, .loc_center {
+    margin: 0 auto 10px auto;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+    border: 4px solid #664422;
+    box-shadow: 0 4px 10px rgba(43, 24, 10, 0.25);
+    transition: all 0.35s ease;
+    cursor: pointer;
+}
+
+/* Верхние и нижние соседние картинки (120x80 -> 240x160) */
+.loc_side {
+    width: 120px;
+    height: 80px;
+}
+
+.loc_side:hover {
+    width: 240px;
+    height: 160px;
+    border: 4px solid #b8860b;
+    box-shadow: 0 10px 25px rgba(184, 134, 11, 0.45);
+}
+
+/* Боковые соседние картинки (120x90 -> 240x180) */
+.loc_side_tall {
+    width: 120px;
+    height: 90px;
+}
+
+.loc_side_tall:hover {
+    width: 240px;
+    height: 180px;
+    border: 4px solid #b8860b;
+    box-shadow: 0 10px 25px rgba(184, 134, 11, 0.45);
+}
+
+/* Центральная картинка текущей локации (320x180 -> 640x360) */
+.loc_center {
+    width: 320px;
+    height: 180px;
+}
+
+.loc_center:hover {
+    width: 640px;
+    height: 360px;
+    border: 4px solid #b8860b;
+    box-shadow: 0 12px 30px rgba(184, 134, 11, 0.5);
+}
+
+/* Заголовок локации — благородный тёмно-бордовый вместо кислотно-красного */
+.description_header {
+    color: #8b1a1a;
+    text-align: center;
+    margin: 10px 0;
+}
+
+/* Текст описания по ширине */
+.description_text {
+    text-align: justify;
+    font-size: 15px;
+    line-height: 1.5;
+    margin: 8px 0;
+}
+
